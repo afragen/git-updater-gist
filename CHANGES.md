@@ -1,4 +1,5 @@
 [unreleased]
+* ci: add PHP 8.6 to the test matrix and a PHP 8.5/8.6 deprecation check (`bin/check-php-deprecations.sh`)
 
 #### 2.7.0 / 2026-11-20
 * fix WPCS errors in the custom autoloader (missing @package tag, function docblock, short array syntax, array alignment, reserved $class param)
