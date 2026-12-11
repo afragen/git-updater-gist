@@ -192,6 +192,7 @@ class Bootstrap {
 			$credentials['token']      = isset( $token ) ? $token : null;
 			$credentials['enterprise'] = ! in_array( $headers['host'], [ 'api.github.com', 'gist.githubusercontent.com' ], true );
 			$credentials['slug']       = $slug;
+			$credentials['gist']       = true;
 		}
 
 		return $credentials;
@@ -206,7 +207,7 @@ class Bootstrap {
 	 * @return array
 	 */
 	public function set_auth_header( $headers, $credentials ) {
-		if ( 'gist' === $credentials['type'] ) {
+		if ( ! empty( $credentials['gist'] ) ) {
 			$headers['headers']['gist'] = $credentials['slug'];
 		}
 
