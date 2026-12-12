@@ -242,7 +242,7 @@ class Gist_API extends API implements API_Interface {
 		array_filter(
 			$response,
 			function ( $e ) use ( &$arr ) {
-				$arr['private']      = isset( $e->public ) ? ! $e->public : false;
+				$arr['private']      = isset( $e->public ) ? ! $e->public : null;
 				$arr['last_updated'] = $e->updated_at ?? '';
 				$arr['added']        = $e->created_at ?? '';
 				$arr['watchers']     = $e->comments ?? 0;
