@@ -1,4 +1,6 @@
 [unreleased]
+
+#### 2.7.1 / 2026-12-12
 * security: treat a missing privacy flag as unknown (`null`) rather than public, matching Git Updater's fail-closed privacy gate
 * security: mark Gist credentials so `set_auth_header()` sets the `gist` identity header without adding it to GitHub requests
 * ci: add PHP 8.6 to the test matrix and a PHP 8.5/8.6 deprecation check (`bin/check-php-deprecations.sh`)
